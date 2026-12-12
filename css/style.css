@@ -514,37 +514,38 @@ a {
     padding-bottom: 20px;
 }
 
-/* =================================
-   SISTEMA DEPORTIVO - ESTÉTICA HOGWARTS
-================================= */
+
+/* =========================================
+   HETNE QUIDDITCH - SALÓN DE QUIDDITCH
+========================================= */
 
 .sports-section {
-    background:
+    background-image:
         linear-gradient(
-            rgba(12, 10, 9, 0.48),
-            rgba(12, 10, 9, 0.68)
+            rgba(10, 8, 7, 0.38),
+            rgba(10, 8, 7, 0.58)
         ),
-        url("../img/quidditch-interior.png");
+        url("../img/quidditch-interior.png") !important;
 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: scroll;
 
     padding: 100px 0;
-    position: relative;
+    min-height: 600px;
 }
 
-/* TÍTULO */
+/* TÍTULO DE LA SECCIÓN */
 
 .sports-section .section-heading h2 {
-    color: #f3e5cb;
+    color: #f2dfbd;
     font-family: Georgia, serif;
     font-size: 42px;
-    letter-spacing: 1px;
-    text-shadow: 0 3px 12px #000;
+    text-shadow: 0 2px 12px #000;
 }
 
-.sports-section .eyebrow {
+.sports-section .section-heading .eyebrow {
     color: #d6ad70;
     letter-spacing: 5px;
 }
@@ -552,39 +553,42 @@ a {
 /* TARJETAS */
 
 .sports-section .sport-card {
-    position: relative;
-    background: rgba(15, 13, 12, 0.88);
-    border: 1px solid #a77a3e;
+    background: rgba(15, 12, 10, 0.88) !important;
+    border: 1px solid #a77a3e !important;
     border-radius: 3px;
+
     padding: 35px 25px;
     min-height: 245px;
 
     box-shadow:
-        0 0 12px rgba(190, 133, 57, 0.20),
-        inset 0 0 20px rgba(190, 133, 57, 0.06);
+        0 0 14px rgba(190, 133, 57, 0.22),
+        inset 0 0 20px rgba(190, 133, 57, 0.08);
 
     transition: all 0.3s ease;
 }
 
-/* BRILLO AL PASAR EL RATÓN */
+/* EFECTO AL PASAR EL RATÓN */
 
 .sports-section .sport-card:hover {
     transform: translateY(-7px);
-    border-color: #e5bd78;
+    border-color: #f0c77e !important;
 
     box-shadow:
-        0 0 22px rgba(218, 164, 87, 0.45),
+        0 0 25px rgba(218, 164, 87, 0.45),
         inset 0 0 20px rgba(190, 133, 57, 0.12);
 }
 
-/* NÚMEROS */
+/* NÚMEROS E ICONOS */
 
-.sports-section .sport-card .card-number,
 .sports-section .sport-card span {
     color: #d6ad70;
 }
 
-/* TÍTULOS DE LAS TARJETAS */
+.sports-section .sport-card .sport-icon {
+    color: #d6ad70;
+}
+
+/* TÍTULOS */
 
 .sports-section .sport-card h3 {
     color: #f4e8d5;
