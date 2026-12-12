@@ -306,33 +306,85 @@ a {
     gap: 18px;
 }
 
+
 .sport-card {
-    padding: 28px 22px;
-    border: 1px solid #555b63;
-    background: rgba(255,255,255,0.035);
-    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+    min-height: 235px;
+    padding: 30px 24px;
+    border: 1px solid #626a73;
+    border-top: 3px solid #aeb8c3;
+    background:
+        linear-gradient(145deg, rgba(255,255,255,0.09), rgba(255,255,255,0.015));
+    transition: transform 0.35s ease, border-color 0.35s ease,
+                background 0.35s ease, box-shadow 0.35s ease;
+}
+
+.sport-card::before {
+    position: absolute;
+    right: 18px;
+    top: 28px;
+    font-size: 76px;
+    line-height: 1;
+    color: rgba(210, 216, 224, 0.10);
+    pointer-events: none;
+    transition: transform 0.35s ease, color 0.35s ease;
+}
+
+.sport-card:nth-child(1)::before {
+    content: "♛";
+}
+
+.sport-card:nth-child(2)::before {
+    content: "✦";
+}
+
+.sport-card:nth-child(3)::before {
+    content: "⚡";
+}
+
+.sport-card:nth-child(4)::before {
+    content: "§";
 }
 
 .sport-card:hover {
-    border-color: var(--silver);
-    background: rgba(255,255,255,0.08);
+    transform: translateY(-8px);
+    border-color: #c5ccd4;
+    border-top-color: #e0e4e9;
+    background: linear-gradient(145deg, #41474f, #30343a);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.25);
+}
+
+.sport-card:hover::before {
+    color: rgba(210, 216, 224, 0.19);
+    transform: scale(1.12) rotate(-5deg);
 }
 
 .card-number {
-    color: var(--silver);
+    position: relative;
+    z-index: 1;
+    color: #c4ccd5;
     font-size: 12px;
-    letter-spacing: 2px;
+    letter-spacing: 3px;
 }
 
 .sport-card h3 {
-    margin: 20px 0 12px;
-    font-size: 20px;
+    position: relative;
+    z-index: 1;
+    margin: 28px 0 12px;
+    font-size: 21px;
+    letter-spacing: 0.3px;
 }
 
 .sport-card p {
-    color: #c0c4ca;
+    position: relative;
+    z-index: 1;
+    max-width: 250px;
+    color: #c7cbd1;
     font-size: 13px;
+    line-height: 1.8;
 }
+
 
 
 /* FOOTER */
