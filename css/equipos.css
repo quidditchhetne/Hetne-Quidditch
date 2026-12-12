@@ -1,0 +1,300 @@
+
+/* =====================================
+   HETNE QUIDDITCH - PAGINA DE EQUIPOS
+===================================== */
+
+.teams-page {
+    background: #eeece7;
+}
+
+/* PORTADA */
+
+.teams-hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(25, 29, 34, 0.65), rgba(25, 29, 34, 0.85)),
+        url("../img/campo-quidditch.png") center / cover no-repeat;
+    padding: 70px 20px;
+}
+
+.teams-hero-content {
+    max-width: 800px;
+}
+
+.teams-eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #aeb7c1;
+    margin-bottom: 18px;
+}
+
+.teams-hero h1 {
+    font-size: clamp(42px, 7vw, 72px);
+    letter-spacing: 5px;
+}
+
+.teams-hero-content > p:last-child {
+    color: #e0e2e5;
+    font-size: 14px;
+}
+
+.teams-line {
+    width: 75px;
+    height: 2px;
+    background: #c5ad7b;
+    margin: 25px auto;
+}
+
+/* INTRODUCCION */
+
+.teams-introduction {
+    max-width: 850px;
+    margin: auto;
+    padding: 75px 25px 55px;
+    text-align: center;
+}
+
+.teams-introduction h2 {
+    color: #30343a;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.teams-introduction > p:last-of-type {
+    color: #777d84;
+    font-size: 15px;
+}
+
+.teams-introduction .teams-eyebrow {
+    color: #8b806d;
+}
+
+.team-distribution {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.team-distribution div {
+    padding: 20px 10px;
+    background: #30343a;
+    color: white;
+    border-bottom: 3px solid #b69a67;
+}
+
+.team-distribution strong {
+    display: block;
+    font-size: 30px;
+    color: #d3bd91;
+}
+
+.team-distribution span {
+    display: block;
+    margin-top: 5px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #d5d7da;
+}
+
+/* EQUIPOS */
+
+.house-teams {
+    max-width: 1250px;
+    width: 90%;
+    margin: auto;
+    padding: 20px 0 90px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.team-panel {
+    background: #292d32;
+    color: white;
+    padding: 30px;
+    border: 1px solid #777;
+    border-top: 4px solid #aaa;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.team-heading {
+    text-align: center;
+    padding-bottom: 22px;
+}
+
+.team-label {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #c4c6ca;
+}
+
+.team-heading h2 {
+    font-size: 29px;
+    letter-spacing: 3px;
+    margin: 8px 0;
+}
+
+.team-heading p {
+    color: #c3c6ca;
+    font-size: 12px;
+}
+
+.team-count {
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.06);
+    color: #d8c49c;
+    font-size: 12px;
+    letter-spacing: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* TITULARES Y SUPLENTES */
+
+.roster-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.roster-group {
+    padding: 17px 14px;
+    background: rgba(0, 0, 0, 0.22);
+    border: 1px solid rgba(190, 157, 91, 0.35);
+}
+
+.roster-group h3 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 15px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(190, 157, 91, 0.35);
+    color: #d7bd85;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.roster-group h3 span {
+    color: #bfc2c6;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+.roster-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    color: #e3e3e3;
+    font-size: 12px;
+}
+
+.roster-row:last-child {
+    border-bottom: none;
+}
+
+.roster-row strong {
+    color: #d7bd85;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.substitutes {
+    background: rgba(255, 255, 255, 0.035);
+}
+
+.substitutes h3,
+.substitutes .roster-row strong {
+    color: #c5c8cd;
+}
+
+/* COLORES DE LAS CASAS */
+
+.ravenclaw-panel {
+    border-top-color: #607d9e;
+}
+
+.ravenclaw-panel .team-heading h2 {
+    color: #a9bfd9;
+}
+
+.gryffindor-panel {
+    border-top-color: #984d50;
+}
+
+.gryffindor-panel .team-heading h2 {
+    color: #d69a8c;
+}
+
+.slytherin-panel {
+    border-top-color: #557e68;
+}
+
+.slytherin-panel .team-heading h2 {
+    color: #a4c5ae;
+}
+
+.hufflepuff-panel {
+    border-top-color: #c2a44d;
+}
+
+.hufflepuff-panel .team-heading h2 {
+    color: #d8c27d;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .house-teams {
+        grid-template-columns: 1fr;
+        max-width: 650px;
+    }
+}
+
+@media (max-width: 600px) {
+    .teams-hero {
+        min-height: 300px;
+    }
+
+    .teams-hero h1 {
+        font-size: 39px;
+    }
+
+    .teams-introduction h2 {
+        font-size: 26px;
+    }
+
+    .team-distribution {
+        gap: 8px;
+    }
+
+    .team-distribution div {
+        padding: 15px 5px;
+    }
+
+    .team-distribution strong {
+        font-size: 24px;
+    }
+
+    .team-distribution span {
+        font-size: 9px;
+    }
+
+    .team-panel {
+        padding: 20px 14px;
+    }
+
+    .roster-columns {
+        grid-template-columns: 1fr;
+    }
+}
