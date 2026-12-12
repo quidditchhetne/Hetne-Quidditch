@@ -774,10 +774,11 @@
 .player-slot {
     display: flex;
     align-items: center;
-    gap: 13px;
-    padding: 13px;
+    gap: 16px;
+    padding: 22px 20px;
+    min-height: 105px;
     background: rgba(255, 255, 255, 0.08);
-    border: 1px solid rgba(220, 230, 240, 0.12);
+    border: 1px solid rgba(220, 230, 240, 0.18);
 }
 
 .player-number {
