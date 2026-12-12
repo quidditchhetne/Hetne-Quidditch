@@ -218,22 +218,6 @@ a {
 }
 
 
-/* CASAS */
-
-.houses {
-    background-image:
-        linear-gradient(
-            rgba(20, 23, 28, 0.48),
-            rgba(20, 23, 28, 0.72)
-        ),
-        url("../img/casas-hogwarts.png");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: scroll;
-}
-
 .section-heading {
     text-align: center;
     margin-bottom: 38px;
@@ -435,9 +419,28 @@ a {
         font-size: 25px;
     }
 }
-/* Texto de la sección de las casas */
-.houses .eyebrow,
-.houses h2,
-.houses > p {
+/* FONDO CONTINUO: PRESENTACIÓN + CASAS */
+.houses-background {
+    background-image:
+        linear-gradient(
+            rgba(20, 23, 28, 0.48),
+            rgba(20, 23, 28, 0.65)
+        ),
+        url("../img/casas-hogwarts.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+.houses-background .introduction,
+.houses-background .houses {
+    background: transparent;
+}
+
+.houses-background .eyebrow,
+.houses-background h2,
+.houses-background p {
     color: #ffffff;
 }
