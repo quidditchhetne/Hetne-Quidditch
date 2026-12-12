@@ -514,23 +514,87 @@ a {
     padding-bottom: 20px;
 }
 
-/* FONDO DE LA SECCIÓN: SISTEMA DEPORTIVO */
+/* =================================
+   SISTEMA DEPORTIVO - ESTÉTICA HOGWARTS
+================================= */
 
 .sports-section {
     background:
         linear-gradient(
-            rgba(25, 29, 35, 0.55),
-            rgba(25, 29, 35, 0.72)
+            rgba(12, 10, 9, 0.48),
+            rgba(12, 10, 9, 0.68)
         ),
-        url("../img/quidditch-interior.png") center center / cover no-repeat !important;
+        url("../img/quidditch-interior.png");
 
-    background-color: #22262b;
-    min-height: 550px;
-    padding: 90px 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 100px 0;
+    position: relative;
 }
 
+/* TÍTULO */
+
+.sports-section .section-heading h2 {
+    color: #f3e5cb;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 1px;
+    text-shadow: 0 3px 12px #000;
+}
+
+.sports-section .eyebrow {
+    color: #d6ad70;
+    letter-spacing: 5px;
+}
+
+/* TARJETAS */
+
 .sports-section .sport-card {
-    background: rgba(35, 39, 45, 0.72);
-    backdrop-filter: blur(3px);
-    border: 1px solid rgba(255, 255, 255, 0.35);
+    position: relative;
+    background: rgba(15, 13, 12, 0.88);
+    border: 1px solid #a77a3e;
+    border-radius: 3px;
+    padding: 35px 25px;
+    min-height: 245px;
+
+    box-shadow:
+        0 0 12px rgba(190, 133, 57, 0.20),
+        inset 0 0 20px rgba(190, 133, 57, 0.06);
+
+    transition: all 0.3s ease;
+}
+
+/* BRILLO AL PASAR EL RATÓN */
+
+.sports-section .sport-card:hover {
+    transform: translateY(-7px);
+    border-color: #e5bd78;
+
+    box-shadow:
+        0 0 22px rgba(218, 164, 87, 0.45),
+        inset 0 0 20px rgba(190, 133, 57, 0.12);
+}
+
+/* NÚMEROS */
+
+.sports-section .sport-card .card-number,
+.sports-section .sport-card span {
+    color: #d6ad70;
+}
+
+/* TÍTULOS DE LAS TARJETAS */
+
+.sports-section .sport-card h3 {
+    color: #f4e8d5;
+    font-family: Georgia, serif;
+    font-size: 27px;
+}
+
+/* DESCRIPCIONES */
+
+.sports-section .sport-card p {
+    color: #d5c9b9;
+    line-height: 1.7;
 }
