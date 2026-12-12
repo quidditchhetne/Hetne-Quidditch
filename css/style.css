@@ -602,3 +602,90 @@ a {
     color: #d5c9b9;
     line-height: 1.7;
 }
+
+/* SIMBOLOS DORADOS DE LAS TARJETAS */
+
+.sport-card {
+    position: relative;
+    overflow: hidden;
+    background: rgba(15, 12, 9, 0.88);
+    border: 1px solid #a77a3b;
+    box-shadow: 0 0 12px rgba(190, 133, 55, 0.12);
+    padding: 32px;
+    transition: 0.3s ease;
+}
+
+.sport-card:hover {
+    transform: translateY(-6px);
+    border-color: #e0b66c;
+    box-shadow: 0 0 22px rgba(224, 182, 108, 0.3);
+}
+
+.sport-icon {
+    display: block;
+    color: #d6ad68;
+    font-size: 42px;
+    margin: 15px 0 22px;
+    text-align: center;
+    filter: drop-shadow(0 0 5px rgba(214, 173, 104, 0.4));
+}
+
+.quaffle-icon {
+    font-size: 48px;
+}
+
+.card-number {
+    color: #c9a56a;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.sport-card h3 {
+    color: #f1dfc2;
+    font-family: Georgia, serif;
+    font-size: 27px;
+}
+
+.sport-card p {
+    color: #d2c4ae;
+    line-height: 1.7;
+}
+
+/* SNITCH DORADA */
+
+.golden-snitch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    margin: 45px auto 0;
+    width: 110px;
+    height: 45px;
+    filter: drop-shadow(0 0 8px rgba(224, 182, 108, 0.6));
+}
+
+.snitch-ball {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff0b5, #d5a33e 55%, #80551c);
+    border: 1px solid #f3d28a;
+    z-index: 2;
+}
+
+.snitch-wing {
+    width: 38px;
+    height: 20px;
+    border-top: 2px solid #e6c27c;
+    border-bottom: 1px solid #a77a3b;
+}
+
+.snitch-wing.left {
+    transform: skewY(-25deg);
+    border-radius: 100% 0 0 0;
+}
+
+.snitch-wing.right {
+    transform: skewY(25deg);
+    border-radius: 0 100% 0 0;
+}
