@@ -298,3 +298,312 @@
         grid-template-columns: 1fr;
     }
 }
+
+
+/* =====================================
+   PAGINA INDIVIDUAL RAVENCLAW
+===================================== */
+
+.ravenclaw-detail {
+    background: #e9edf1;
+}
+
+.house-detail-hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 70px 20px;
+    background:
+        linear-gradient(rgba(13, 30, 48, 0.75), rgba(13, 30, 48, 0.88)),
+        url("../img/casas-hogwarts.png") center / cover no-repeat;
+    border-bottom: 4px solid #9aadc2;
+}
+
+.house-detail-content {
+    max-width: 800px;
+}
+
+.ravenclaw-crest {
+    font-size: 55px;
+    color: #b7c8da;
+    margin: 15px 0;
+}
+
+.house-detail-label {
+    color: #b9c9dc;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.house-detail-hero h1 {
+    font-size: clamp(42px, 7vw, 70px);
+    letter-spacing: 6px;
+    margin: 10px 0;
+    color: #e3eaf2;
+}
+
+.house-detail-hero .teams-line {
+    background: #a9bdd3;
+}
+
+.house-detail-hero p:last-of-type {
+    color: #d7e0e9;
+}
+
+.house-detail-motto {
+    display: block;
+    margin-top: 30px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #b9c9dc;
+}
+
+/* INFORMACION DEL EQUIPO */
+
+.team-overview {
+    max-width: 900px;
+    margin: auto;
+    padding: 75px 25px 65px;
+    text-align: center;
+}
+
+.team-overview .teams-eyebrow {
+    color: #607d9e;
+}
+
+.team-overview h2 {
+    color: #263d57;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.team-overview > p:not(.teams-eyebrow) {
+    color: #6c7784;
+    line-height: 1.7;
+}
+
+.team-overview-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.team-overview-stats div {
+    padding: 22px 10px;
+    background: #263d57;
+    border-bottom: 3px solid #9aadc2;
+}
+
+.team-overview-stats strong {
+    display: block;
+    color: #dce6f0;
+    font-size: 30px;
+}
+
+.team-overview-stats span {
+    display: block;
+    color: #c0cddd;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+}
+
+/* PLANTILLA */
+
+.ravenclaw-roster {
+    max-width: 1100px;
+    width: 90%;
+    margin: auto;
+    padding-bottom: 60px;
+}
+
+.roster-section-heading {
+    text-align: center;
+    margin: 20px 0 35px;
+}
+
+.roster-section-heading .teams-eyebrow {
+    color: #607d9e;
+}
+
+.roster-section-heading h2 {
+    color: #263d57;
+    font-size: 30px;
+    margin: 10px 0;
+}
+
+.roster-section-heading > p:last-child {
+    color: #778391;
+    font-size: 14px;
+}
+
+.player-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.player-position-group {
+    padding: 22px;
+    background: #263d57;
+    border: 1px solid #7189a3;
+    border-top: 3px solid #a9bdd3;
+    box-shadow: 0 8px 20px rgba(25, 45, 65, 0.12);
+}
+
+.player-position-group h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 15px;
+    margin-bottom: 12px;
+    color: #e1eaf3;
+    font-size: 14px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid rgba(220, 230, 240, 0.2);
+}
+
+.player-position-group h3 span {
+    color: #b8c9da;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.player-slots {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.player-slot {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(220, 230, 240, 0.12);
+}
+
+.player-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 35px;
+    height: 35px;
+    background: #a9bdd3;
+    color: #263d57;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.player-slot > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.player-slot strong {
+    display: block;
+    color: white;
+    font-size: 13px;
+}
+
+.player-slot small {
+    display: block;
+    color: #c0cddd;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.player-status {
+    color: #d7e4f0;
+    font-size: 9px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.substitutes-heading {
+    margin-top: 75px;
+}
+
+.substitute-slot {
+    background: rgba(255, 255, 255, 0.035);
+    border-style: dashed;
+}
+
+.substitute-slot .player-number {
+    background: #77899d;
+    color: white;
+}
+
+.substitute-slot .player-status {
+    color: #bdc9d6;
+}
+
+/* VOLVER */
+
+.back-to-home {
+    text-align: center;
+    padding: 20px 20px 80px;
+}
+
+.back-to-home a {
+    display: inline-block;
+    padding: 15px 25px;
+    border: 1px solid #607d9e;
+    color: #263d57;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.back-to-home a:hover {
+    background: #263d57;
+    color: white;
+}
+
+/* ADAPTACION MOVIL */
+
+@media (max-width: 700px) {
+    .house-detail-hero {
+        min-height: 340px;
+    }
+
+    .house-detail-hero h1 {
+        font-size: 39px;
+    }
+
+    .team-overview-stats {
+        gap: 8px;
+    }
+
+    .team-overview-stats div {
+        padding: 17px 5px;
+    }
+
+    .team-overview-stats strong {
+        font-size: 24px;
+    }
+
+    .team-overview-stats span {
+        font-size: 9px;
+    }
+
+    .player-groups {
+        grid-template-columns: 1fr;
+    }
+
+    .player-slot {
+        gap: 9px;
+        padding: 11px 9px;
+    }
+
+    .player-status {
+        font-size: 8px;
+    }
+}
