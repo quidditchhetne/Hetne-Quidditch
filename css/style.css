@@ -516,27 +516,21 @@ a {
 
 /* FONDO DE LA SECCIÓN: SISTEMA DEPORTIVO */
 
-.sports-background {
-    position: relative;
-    background-image:
+.sports-section {
+    background:
         linear-gradient(
-            rgba(20, 23, 28, 0.72),
-            rgba(20, 23, 28, 0.82)
+            rgba(25, 29, 35, 0.55),
+            rgba(25, 29, 35, 0.72)
         ),
-        url("../img/quidditch-interior.png");
+        url("../img/quidditch-interior.png") center center / cover no-repeat !important;
 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: scroll;
-
-    padding: 90px 5%;
-    min-height: 480px;
+    background-color: #22262b;
+    min-height: 550px;
+    padding: 90px 0;
 }
 
-/* Mantener el contenido por encima del fondo */
-
-.sports-background > * {
-    position: relative;
-    z-index: 1;
+.sports-section .sport-card {
+    background: rgba(35, 39, 45, 0.72);
+    backdrop-filter: blur(3px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
 }
