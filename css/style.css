@@ -689,3 +689,136 @@ a {
     transform: skewY(25deg);
     border-radius: 0 100% 0 0;
 }
+
+
+/* TARJETAS DORADAS HETNE */
+
+.sports-section {
+    background: transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.sports-section .section-heading {
+    margin-bottom: 65px;
+}
+
+.sports-section .section-heading h2 {
+    color: #f3e5c9;
+    font-family: Georgia, serif;
+    font-size: 46px;
+}
+
+.sports-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.sport-card {
+    position: relative;
+    min-height: 270px;
+    padding: 38px 28px;
+    background: rgba(12, 9, 7, 0.88);
+    border: 1px solid rgba(202, 157, 83, 0.85);
+    box-shadow: 0 0 18px rgba(190, 132, 54, 0.12);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.sport-card::before,
+.sport-card::after {
+    content: none !important;
+    display: none !important;
+}
+
+.sport-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px rgba(220, 170, 90, 0.3);
+}
+
+.sport-symbol {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 22px;
+}
+
+.sport-symbol svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: #d6ad69;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.card-number {
+    display: block;
+    color: #d6ad69;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.sport-card h3 {
+    color: #f4e8d2;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.sport-card p {
+    color: #d2c7b6;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* SNITCH DORADA */
+
+.golden-snitch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    margin: 55px auto 0;
+    height: 45px;
+}
+
+.snitch-ball {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff0b5, #d4a64d 55%, #80551c);
+    box-shadow: 0 0 18px rgba(226, 179, 91, .8);
+    position: relative;
+    z-index: 2;
+}
+
+.snitch-wing {
+    width: 65px;
+    height: 25px;
+    border-top: 2px solid #d6ad69;
+    border-radius: 50%;
+}
+
+.snitch-wing.left {
+    transform: rotate(20deg);
+    margin-right: -5px;
+}
+
+.snitch-wing.right {
+    transform: rotate(-20deg);
+    margin-left: -5px;
+}
+
+@media (max-width: 900px) {
+    .sports-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .sports-grid {
+        grid-template-columns: 1fr;
+    }
+}
