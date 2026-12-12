@@ -513,3 +513,24 @@ a {
     padding-top: 35px;
     padding-bottom: 20px;
 }
+
+/* FONDO DE LA SECCIÓN DEPORTIVA */
+.sports {
+    background-image:
+        linear-gradient(
+            rgba(20, 20, 22, 0.55),
+            rgba(20, 20, 22, 0.75)
+        ),
+        url("../img/sistema-quidditch.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+/* Mantener las tarjetas por encima del fondo */
+.sports .sports-grid {
+    position: relative;
+    z-index: 1;
+}
