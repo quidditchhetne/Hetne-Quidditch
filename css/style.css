@@ -1,0 +1,427 @@
+
+/* =================================
+   HETNE QUIDDITCH
+   HOGWARTS ETERNAL
+================================= */
+
+:root {
+    --background: #eeece7;
+    --surface: #ffffff;
+    --graphite: #30343a;
+    --dark: #22262b;
+    --silver: #b8bdc4;
+    --text: #292c30;
+    --muted: #777d84;
+
+    --ravenclaw: #344c6b;
+    --ravenclaw-light: #b8c0ca;
+
+    --gryffindor: #783b40;
+    --gryffindor-light: #c6a66b;
+
+    --slytherin: #345747;
+    --slytherin-light: #b8c0ca;
+
+    --hufflepuff: #b69a4c;
+    --hufflepuff-dark: #252525;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.section-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* HEADER */
+
+.header {
+    background: var(--graphite);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #555b63;
+}
+
+.header-inner {
+    max-width: 1350px;
+    width: 92%;
+    min-height: 76px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.brand span {
+    color: var(--silver);
+    font-weight: normal;
+}
+
+.navigation {
+    display: flex;
+    gap: 28px;
+}
+
+.navigation a {
+    color: #e2e3e5;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 610px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+
+    background-image:
+        linear-gradient(
+            rgba(18, 21, 25, 0.48),
+            rgba(18, 21, 25, 0.76)
+        ),
+        url("../img/campo-quidditch.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 70px 20px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #c6cbd1;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 82px);
+    line-height: 1.04;
+    letter-spacing: 5px;
+}
+
+.silver-line,
+.footer-line {
+    width: 75px;
+    height: 2px;
+    background: var(--silver);
+    margin: 28px auto;
+}
+
+.hero-description {
+    color: #e2e3e5;
+    margin-bottom: 32px;
+}
+
+.primary-button {
+    display: inline-block;
+    border: 1px solid #c4c8ce;
+    padding: 14px 28px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.primary-button:hover {
+    background: white;
+    color: var(--dark);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    color: #c1c5ca;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+/* INTRODUCCIÓN */
+
+.introduction {
+    text-align: center;
+    padding-top: 90px;
+    padding-bottom: 90px;
+    max-width: 850px;
+}
+
+.eyebrow.dark {
+    color: var(--muted);
+}
+
+.introduction h2,
+.section-heading h2 {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.introduction > p:last-child {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+
+/* CASAS */
+
+.houses {
+    padding-bottom: 100px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+}
+
+.house-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.house-card {
+    padding: 35px 20px;
+    text-align: center;
+    color: white;
+    border-bottom: 4px solid rgba(255,255,255,0.35);
+    transition: 0.3s;
+}
+
+.house-card:hover {
+    transform: translateY(-5px);
+}
+
+.house-symbol {
+    font-size: 38px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.house-card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.house-card p {
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.house-card span {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.ravenclaw {
+    background: var(--ravenclaw);
+    border-color: var(--ravenclaw-light);
+}
+
+.gryffindor {
+    background: var(--gryffindor);
+    border-color: var(--gryffindor-light);
+}
+
+.slytherin {
+    background: var(--slytherin);
+    border-color: var(--slytherin-light);
+}
+
+.hufflepuff {
+    background: var(--hufflepuff);
+    color: var(--hufflepuff-dark);
+    border-color: var(--hufflepuff-dark);
+}
+
+
+/* SECCIÓN DEPORTIVA */
+
+.sports-section {
+    background: var(--graphite);
+    color: white;
+    padding: 85px 0 100px;
+}
+
+.section-heading.light > p:last-child {
+    color: #c0c4ca;
+}
+
+.sports-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.sport-card {
+    padding: 28px 22px;
+    border: 1px solid #555b63;
+    background: rgba(255,255,255,0.035);
+    transition: 0.3s;
+}
+
+.sport-card:hover {
+    border-color: var(--silver);
+    background: rgba(255,255,255,0.08);
+}
+
+.card-number {
+    color: var(--silver);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.sport-card h3 {
+    margin: 20px 0 12px;
+    font-size: 20px;
+}
+
+.sport-card p {
+    color: #c0c4ca;
+    font-size: 13px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #22262b;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.footer h2 {
+    letter-spacing: 3px;
+    font-size: 20px;
+}
+
+.footer p {
+    color: var(--silver);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+.footer-line {
+    margin: 22px auto;
+}
+
+.footer small {
+    color: #aeb3ba;
+    font-size: 10px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .house-grid,
+    .sports-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header-inner {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .house-grid,
+    .sports-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .introduction h2,
+    .section-heading h2 {
+        font-size: 25px;
+    }
+}
