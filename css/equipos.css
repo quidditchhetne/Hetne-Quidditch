@@ -947,25 +947,25 @@
     }
 }
 
-/* FONDO DEFINITIVO DE LA PAGINA RAVENCLAW */
-
+/* FONDO RAVENCLAW */
 body.teams-page.ravenclaw-detail {
     min-height: 100vh;
     background:
         radial-gradient(
-            circle at 15% 15%,
-            rgba(91, 132, 177, 0.22),
+            circle at 10% 15%,
+            rgba(104, 151, 202, 0.30),
             transparent 35%
         ),
         radial-gradient(
-            circle at 85% 75%,
-            rgba(48, 79, 117, 0.18),
+            circle at 90% 80%,
+            rgba(75, 112, 160, 0.25),
             transparent 40%
         ),
         linear-gradient(
             135deg,
-            #e8eef5,
-            #d5e0ec,
-            #edf1f6
+            #dce7f3,
+            #b9cce0,
+            #e5edf6
         ) !important;
+    background-attachment: fixed;
 }
