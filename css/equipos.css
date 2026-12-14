@@ -927,27 +927,15 @@
     }
 }
 
-/* FONDO RAVENCLAW */
+/* FONDO GENERAL RAVENCLAW */
 body.teams-page.ravenclaw-detail {
     min-height: 100vh;
     background:
-        radial-gradient(
-            circle at 10% 15%,
-            rgba(104, 151, 202, 0.30),
-            transparent 35%
-        ),
-        radial-gradient(
-            circle at 90% 80%,
-            rgba(75, 112, 160, 0.25),
-            transparent 40%
-        ),
         linear-gradient(
-            135deg,
-            #dce7f3,
-            #b9cce0,
-            #e5edf6
-        ) !important;
-    background-attachment: fixed;
+            rgba(10, 20, 35, 0.78),
+            rgba(10, 20, 35, 0.84)
+        ),
+        url("../img/ravenclaw-quidditch.png") center center / cover fixed no-repeat !important;
 }
 
 /* FONDO GENERAL DE RAVENCLAW */
