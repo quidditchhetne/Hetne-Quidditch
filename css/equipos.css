@@ -932,10 +932,10 @@ body.teams-page.ravenclaw-detail {
     min-height: 100vh;
     background:
         linear-gradient(
-            rgba(10, 20, 35, 0.78),
-            rgba(10, 20, 35, 0.84)
+            rgba(10, 20, 40, 0.18),
+            rgba(10, 20, 40, 0.28)
         ),
-        url("../img/ravenclaw-quidditch.png") center center / cover fixed no-repeat !important;
+        url("../img/fondo-ravenclaw.png") center center / cover fixed no-repeat !important;
 }
 
 /* FONDO GENERAL DE RAVENCLAW */
