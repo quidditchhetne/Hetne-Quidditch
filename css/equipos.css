@@ -318,10 +318,10 @@
     text-align: center;
     color: white;
     padding: 70px 20px;
+
     background:
-        background:
-    linear-gradient(rgba(13, 30, 48, 0.45), rgba(13, 30, 48, 0.65)),
-    url("../img/ravenclaw-quidditch.png") center / cover no-repeat;
+        linear-gradient(rgba(13, 30, 48, 0.45), rgba(13, 30, 48, 0.65)),
+        url("../img/ravenclaw-quidditch.png") center / cover no-repeat;
 }
 
 .house-detail-content {
