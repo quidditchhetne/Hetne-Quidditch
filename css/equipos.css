@@ -969,3 +969,14 @@ body.teams-page.ravenclaw-detail {
         ) !important;
     background-attachment: fixed;
 }
+
+/* FONDO GENERAL DE RAVENCLAW */
+
+body.ravenclaw-detail {
+    min-height: 100vh;
+    background-image: url("../img/fondo-ravenclaw.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
