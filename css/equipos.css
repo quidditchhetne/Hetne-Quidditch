@@ -305,9 +305,7 @@
 ===================================== */
 
 .ravenclaw-detail {
-    background:
-        linear-gradient(rgba(13, 30, 48, 0.45), rgba(13, 30, 48, 0.65)),
-        url("../img/ravenclaw-quidditch.png") center / cover no-repeat;
+    background: #0d1e30;
 }
 
 .house-detail-hero {
