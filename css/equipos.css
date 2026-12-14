@@ -305,23 +305,13 @@
 ===================================== */
 
 .ravenclaw-detail {
+    min-height: 100vh;
     background:
-        radial-gradient(
-            circle at 15% 15%,
-            rgba(91, 132, 177, 0.20),
-            transparent 35%
-        ),
-        radial-gradient(
-            circle at 85% 75%,
-            rgba(48, 79, 117, 0.16),
-            transparent 40%
-        ),
         linear-gradient(
-            135deg,
-            #e8eef5,
-            #d5e0ec,
-            #edf1f6
-        );
+            rgba(8, 20, 40, 0.30),
+            rgba(8, 20, 40, 0.30)
+        ),
+        url("../img/fondo-ravenclaw.png") center center / cover fixed no-repeat;
 }
 
 .house-detail-hero {
@@ -630,23 +620,13 @@
 ===================================== */
 
 .ravenclaw-detail {
+    min-height: 100vh;
     background:
-        radial-gradient(
-            circle at 15% 15%,
-            rgba(91, 132, 177, 0.20),
-            transparent 35%
-        ),
-        radial-gradient(
-            circle at 85% 75%,
-            rgba(48, 79, 117, 0.16),
-            transparent 40%
-        ),
         linear-gradient(
-            135deg,
-            #e8eef5,
-            #d5e0ec,
-            #edf1f6
-        );
+            rgba(8, 20, 40, 0.30),
+            rgba(8, 20, 40, 0.30)
+        ),
+        url("../img/fondo-ravenclaw.png") center center / cover fixed no-repeat;
 }
 
 .house-detail-hero {
