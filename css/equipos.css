@@ -625,10 +625,9 @@
     text-align: center;
     color: white;
     padding: 70px 20px;
-    background:
-        linear-gradient(rgba(13, 30, 48, 0.75), rgba(13, 30, 48, 0.88)),
-        url("../img/casas-hogwarts.png") center / cover no-repeat;
-    border-bottom: 4px solid #9aadc2;
+   background:
+    linear-gradient(rgba(13, 30, 48, 0.45), rgba(13, 30, 48, 0.65)),
+    url("../img/ravenclaw-quidditch.png") center / cover no-repeat;
 }
 
 .house-detail-content {
