@@ -948,3 +948,24 @@ body.ravenclaw-detail {
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
+
+
+/* MEJORAR LEGIBILIDAD DE LA ALINEACIÓN RAVENCLAW */
+
+.roster-section-heading h2 {
+    color: #172f49 !important;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.45);
+}
+
+.roster-section-heading p {
+    color: #344d68 !important;
+}
+
+.roster-section-heading .teams-eyebrow {
+    color: #385875 !important;
+}
+
+/* Títulos de las posiciones */
+.player-position-group h3 {
+    color: #f0f4fa;
+}
