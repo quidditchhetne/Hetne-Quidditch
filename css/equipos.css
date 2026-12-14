@@ -969,3 +969,345 @@ body.ravenclaw-detail {
 .player-position-group h3 {
     color: #f0f4fa;
 }
+
+
+/* ==========================================
+   NUEVO DISEÑO ELEGANTE - RAVENCLAW
+   ========================================== */
+
+/* CABECERA */
+body.ravenclaw-detail .header {
+    background: #10243b !important;
+    border-bottom: 2px solid #c5a45e;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.18);
+}
+
+body.ravenclaw-detail .brand {
+    color: #ffffff !important;
+    font-family: Georgia, serif;
+    letter-spacing: 1px;
+}
+
+body.ravenclaw-detail .brand span {
+    color: #d7dce5 !important;
+}
+
+body.ravenclaw-detail .navigation a {
+    color: #f0f2f6 !important;
+    transition: color .25s ease;
+}
+
+body.ravenclaw-detail .navigation a:hover,
+body.ravenclaw-detail .navigation a.active {
+    color: #e0bd72 !important;
+}
+
+/* FONDO GENERAL: SE CONSERVA LA IMAGEN ACTUAL */
+body.teams-page.ravenclaw-detail {
+    background:
+        linear-gradient(rgba(12, 31, 54, .12), rgba(12, 31, 54, .20)),
+        url("../img/fondo-ravenclaw.png") center center / cover fixed no-repeat !important;
+}
+
+/* CABECERA DE CASA */
+body.ravenclaw-detail .house-detail-hero {
+    min-height: 155px;
+    padding: 35px 20px;
+    background:
+        linear-gradient(rgba(10, 28, 48, .62), rgba(10, 28, 48, .72)),
+        url("../img/ravenclaw-quidditch.png") center 42% / cover no-repeat;
+    border-bottom: 1px solid rgba(198, 165, 94, .7);
+}
+
+body.ravenclaw-detail .house-detail-label {
+    color: #e3c77f;
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+}
+
+body.ravenclaw-detail .house-detail-hero h1 {
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    letter-spacing: 5px;
+    margin: 8px 0;
+}
+
+body.ravenclaw-detail .house-detail-hero .teams-line {
+    width: 65px;
+    height: 2px;
+    background: #c5a45e;
+    margin: 12px auto;
+}
+
+body.ravenclaw-detail .house-detail-hero p:last-of-type {
+    color: #e3eaf2;
+    font-family: Georgia, serif;
+    font-size: 14px;
+}
+
+/* PRESENTACIÓN */
+body.ravenclaw-detail .team-overview {
+    max-width: 1200px;
+    padding: 48px 25px 35px;
+}
+
+body.ravenclaw-detail .team-overview .teams-eyebrow,
+body.ravenclaw-detail .roster-section-heading .teams-eyebrow {
+    color: #243f60 !important;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+body.ravenclaw-detail .team-overview h2,
+body.ravenclaw-detail .roster-section-heading h2 {
+    color: #102c4c !important;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: bold;
+    letter-spacing: -1px;
+    text-shadow: 0 1px 1px rgba(255,255,255,.35);
+}
+
+body.ravenclaw-detail .team-overview > p:not(.teams-eyebrow) {
+    color: #172f49 !important;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* DETALLE DORADO */
+.ravenclaw-ornament {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 12px auto 18px;
+    color: #b28a3d;
+}
+
+.ravenclaw-ornament span {
+    width: 115px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #b28a3d);
+}
+
+.ravenclaw-ornament span:last-child {
+    transform: rotate(180deg);
+}
+
+.ravenclaw-ornament b {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+/* TARJETAS DE CIFRAS */
+body.ravenclaw-detail .team-overview-stats {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 30px;
+}
+
+body.ravenclaw-detail .team-overview-stats div {
+    position: relative;
+    padding: 19px 10px;
+    background: linear-gradient(145deg, #10243c, #183653);
+    border: 1px solid #c5a45e;
+    outline: 1px solid rgba(255,255,255,.55);
+    outline-offset: -5px;
+    box-shadow: 0 4px 10px rgba(8, 24, 42, .20);
+}
+
+body.ravenclaw-detail .team-overview-stats strong {
+    color: #ffffff !important;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 43px;
+    line-height: 1.1;
+}
+
+body.ravenclaw-detail .team-overview-stats span {
+    color: #f0e5cc !important;
+    font-family: Georgia, serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 8px;
+}
+
+/* TÍTULO DE LA PLANTILLA */
+body.ravenclaw-detail .roster-section-heading {
+    margin: 30px 0 35px;
+}
+
+body.ravenclaw-detail .roster-section-heading > p:last-child {
+    color: #243f5b !important;
+    font-family: Georgia, serif;
+    font-size: 15px;
+}
+
+/* GRUPOS DE POSICIONES */
+body.ravenclaw-detail .player-groups {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+body.ravenclaw-detail .player-position-group {
+    padding: 22px;
+    background: rgba(13, 35, 59, .96);
+    border: 1px solid #c5a45e;
+    border-top: 3px solid #d5b66e;
+    box-shadow: 0 7px 20px rgba(9, 25, 42, .22);
+}
+
+body.ravenclaw-detail .player-position-group h3 {
+    color: #f5ead1;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid rgba(213, 182, 110, .5);
+}
+
+body.ravenclaw-detail .player-position-group h3 span {
+    color: #e2c47e;
+    font-size: 10px;
+}
+
+/* FICHAS */
+body.ravenclaw-detail .player-slots {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+body.ravenclaw-detail .player-slot {
+    display: flex !important;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 0 !important;
+    gap: 0;
+    padding: 10px !important;
+    background: rgba(255,255,255,.06);
+    border: 1px solid rgba(213, 182, 110, .3);
+}
+
+body.ravenclaw-detail .player-photo {
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 220px !important;
+    min-height: 0;
+    background: #172d46;
+    border: 1px solid #b99a5c;
+    color: #e4d3ad;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+body.ravenclaw-detail .player-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body.ravenclaw-detail .player-info {
+    display: grid;
+    grid-template-columns: 35px 1fr;
+    column-gap: 10px;
+    align-items: center;
+    padding: 12px 3px 4px;
+}
+
+body.ravenclaw-detail .player-info .player-number {
+    grid-row: span 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px !important;
+    min-width: 35px;
+    height: 35px !important;
+    background: #d0b16c;
+    color: #142b45;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+body.ravenclaw-detail .player-info strong {
+    color: #ffffff !important;
+    font-family: Georgia, serif;
+    font-size: 15px !important;
+    margin: 0;
+}
+
+body.ravenclaw-detail .player-info small {
+    color: #d6c9ad !important;
+    font-size: 11px !important;
+    margin-top: 4px;
+}
+
+/* BOTÓN VOLVER */
+body.ravenclaw-detail .back-to-home a {
+    border: 1px solid #b99a5c;
+    color: #17324f;
+    background: rgba(239, 242, 247, .65);
+    font-family: Georgia, serif;
+    transition: .25s ease;
+}
+
+body.ravenclaw-detail .back-to-home a:hover {
+    background: #142b45;
+    color: #ffffff;
+}
+
+/* ADAPTACIÓN A TABLET */
+@media (max-width: 900px) {
+    body.ravenclaw-detail .team-overview-stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    body.ravenclaw-detail .player-groups {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ADAPTACIÓN A MÓVIL */
+@media (max-width: 600px) {
+    body.ravenclaw-detail .house-detail-hero {
+        min-height: 130px;
+    }
+
+    body.ravenclaw-detail .house-detail-hero h1 {
+        font-size: 28px;
+    }
+
+    body.ravenclaw-detail .team-overview {
+        padding: 38px 15px 25px;
+    }
+
+    body.ravenclaw-detail .team-overview-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 9px;
+    }
+
+    body.ravenclaw-detail .team-overview-stats strong {
+        font-size: 32px;
+    }
+
+    body.ravenclaw-detail .player-slots {
+        grid-template-columns: 1fr;
+    }
+
+    body.ravenclaw-detail .player-photo {
+        height: 280px !important;
+    }
+
+    body.ravenclaw-detail .ravenclaw-roster {
+        width: 94%;
+    }
+
+    .ravenclaw-ornament span {
+        width: 65px;
+    }
+}
